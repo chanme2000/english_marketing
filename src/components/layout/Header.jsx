@@ -17,9 +17,9 @@ const Header = () => {
   }, []);
 
   const menuItems = [
-    { name: '프로그램소개', href: '/' },
-    { name: '참여방법', href: '/#program' },
-    { name: '혜택안내', href: '/#benefit' },
+    { name: '프로그램소개', href: './' },
+    { name: '참여방법', href: '#program' },
+    { name: '혜택안내', href: '#benefit' },
   ];
 
   return (
@@ -31,7 +31,7 @@ const Header = () => {
       )}
     >
       <div className="container mx-auto px-6 flex items-center justify-between">
-        <Link to="/" className="text-2xl font-bold tracking-tight text-slate-900">
+        <Link to="./" className="text-2xl font-bold tracking-tight text-slate-900">
           DKMH
         </Link>
 
